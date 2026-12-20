@@ -1,0 +1,61 @@
+{
+  "algorithms": [
+    "unicast-chain",
+    "multicast-tree",
+    "broadcast",
+    "gossip-push",
+    "gossip-pull",
+    "gossip-push-pull"
+  ],
+  "sizes": [
+    100,
+    50,
+    150
+  ],
+  "seeds": [
+    2026120700,
+    2026120701,
+    2026120702
+  ],
+  "scenarios": [
+    [
+      0,
+      0
+    ],
+    [
+      0.1,
+      0
+    ],
+    [
+      0.3,
+      0
+    ],
+    [
+      0.5,
+      0
+    ],
+    [
+      0,
+      0.1
+    ],
+    [
+      0,
+      0.3
+    ],
+    [
+      0,
+      0.5
+    ],
+    [
+      0.1,
+      0.1
+    ]
+  ],
+  "fanouts": [
+    1,
+    5,
+    10
+  ],
+  "duration": 3000,
+  "interval": 100
+}

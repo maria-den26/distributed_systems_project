@@ -1,0 +1,517 @@
+name: distributed-systems-project
+x-node: &node
+  image: distributed-systems-lab:local
+  mem_limit: 96m
+  cpus: 0.25
+  pids_limit: 64
+  stop_grace_period: 3s
+services:
+  node-0:
+    <<: *node
+    environment:
+      NODE_ID: '0'
+      NODE_COUNT: '100'
+  node-1:
+    <<: *node
+    environment:
+      NODE_ID: '1'
+      NODE_COUNT: '100'
+  node-2:
+    <<: *node
+    environment:
+      NODE_ID: '2'
+      NODE_COUNT: '100'
+  node-3:
+    <<: *node
+    environment:
+      NODE_ID: '3'
+      NODE_COUNT: '100'
+  node-4:
+    <<: *node
+    environment:
+      NODE_ID: '4'
+      NODE_COUNT: '100'
+  node-5:
+    <<: *node
+    environment:
+      NODE_ID: '5'
+      NODE_COUNT: '100'
+  node-6:
+    <<: *node
+    environment:
+      NODE_ID: '6'
+      NODE_COUNT: '100'
+  node-7:
+    <<: *node
+    environment:
+      NODE_ID: '7'
+      NODE_COUNT: '100'
+  node-8:
+    <<: *node
+    environment:
+      NODE_ID: '8'
+      NODE_COUNT: '100'
+  node-9:
+    <<: *node
+    environment:
+      NODE_ID: '9'
+      NODE_COUNT: '100'
+  node-10:
+    <<: *node
+    environment:
+      NODE_ID: '10'
+      NODE_COUNT: '100'
+  node-11:
+    <<: *node
+    environment:
+      NODE_ID: '11'
+      NODE_COUNT: '100'
+  node-12:
+    <<: *node
+    environment:
+      NODE_ID: '12'
+      NODE_COUNT: '100'
+  node-13:
+    <<: *node
+    environment:
+      NODE_ID: '13'
+      NODE_COUNT: '100'
+  node-14:
+    <<: *node
+    environment:
+      NODE_ID: '14'
+      NODE_COUNT: '100'
+  node-15:
+    <<: *node
+    environment:
+      NODE_ID: '15'
+      NODE_COUNT: '100'
+  node-16:
+    <<: *node
+    environment:
+      NODE_ID: '16'
+      NODE_COUNT: '100'
+  node-17:
+    <<: *node
+    environment:
+      NODE_ID: '17'
+      NODE_COUNT: '100'
+  node-18:
+    <<: *node
+    environment:
+      NODE_ID: '18'
+      NODE_COUNT: '100'
+  node-19:
+    <<: *node
+    environment:
+      NODE_ID: '19'
+      NODE_COUNT: '100'
+  node-20:
+    <<: *node
+    environment:
+      NODE_ID: '20'
+      NODE_COUNT: '100'
+  node-21:
+    <<: *node
+    environment:
+      NODE_ID: '21'
+      NODE_COUNT: '100'
+  node-22:
+    <<: *node
+    environment:
+      NODE_ID: '22'
+      NODE_COUNT: '100'
+  node-23:
+    <<: *node
+    environment:
+      NODE_ID: '23'
+      NODE_COUNT: '100'
+  node-24:
+    <<: *node
+    environment:
+      NODE_ID: '24'
+      NODE_COUNT: '100'
+  node-25:
+    <<: *node
+    environment:
+      NODE_ID: '25'
+      NODE_COUNT: '100'
+  node-26:
+    <<: *node
+    environment:
+      NODE_ID: '26'
+      NODE_COUNT: '100'
+  node-27:
+    <<: *node
+    environment:
+      NODE_ID: '27'
+      NODE_COUNT: '100'
+  node-28:
+    <<: *node
+    environment:
+      NODE_ID: '28'
+      NODE_COUNT: '100'
+  node-29:
+    <<: *node
+    environment:
+      NODE_ID: '29'
+      NODE_COUNT: '100'
+  node-30:
+    <<: *node
+    environment:
+      NODE_ID: '30'
+      NODE_COUNT: '100'
+  node-31:
+    <<: *node
+    environment:
+      NODE_ID: '31'
+      NODE_COUNT: '100'
+  node-32:
+    <<: *node
+    environment:
+      NODE_ID: '32'
+      NODE_COUNT: '100'
+  node-33:
+    <<: *node
+    environment:
+      NODE_ID: '33'
+      NODE_COUNT: '100'
+  node-34:
+    <<: *node
+    environment:
+      NODE_ID: '34'
+      NODE_COUNT: '100'
+  node-35:
+    <<: *node
+    environment:
+      NODE_ID: '35'
+      NODE_COUNT: '100'
+  node-36:
+    <<: *node
+    environment:
+      NODE_ID: '36'
+      NODE_COUNT: '100'
+  node-37:
+    <<: *node
+    environment:
+      NODE_ID: '37'
+      NODE_COUNT: '100'
+  node-38:
+    <<: *node
+    environment:
+      NODE_ID: '38'
+      NODE_COUNT: '100'
+  node-39:
+    <<: *node
+    environment:
+      NODE_ID: '39'
+      NODE_COUNT: '100'
+  node-40:
+    <<: *node
+    environment:
+      NODE_ID: '40'
+      NODE_COUNT: '100'
+  node-41:
+    <<: *node
+    environment:
+      NODE_ID: '41'
+      NODE_COUNT: '100'
+  node-42:
+    <<: *node
+    environment:
+      NODE_ID: '42'
+      NODE_COUNT: '100'
+  node-43:
+    <<: *node
+    environment:
+      NODE_ID: '43'
+      NODE_COUNT: '100'
+  node-44:
+    <<: *node
+    environment:
+      NODE_ID: '44'
+      NODE_COUNT: '100'
+  node-45:
+    <<: *node
+    environment:
+      NODE_ID: '45'
+      NODE_COUNT: '100'
+  node-46:
+    <<: *node
+    environment:
+      NODE_ID: '46'
+      NODE_COUNT: '100'
+  node-47:
+    <<: *node
+    environment:
+      NODE_ID: '47'
+      NODE_COUNT: '100'
+  node-48:
+    <<: *node
+    environment:
+      NODE_ID: '48'
+      NODE_COUNT: '100'
+  node-49:
+    <<: *node
+    environment:
+      NODE_ID: '49'
+      NODE_COUNT: '100'
+  node-50:
+    <<: *node
+    environment:
+      NODE_ID: '50'
+      NODE_COUNT: '100'
+  node-51:
+    <<: *node
+    environment:
+      NODE_ID: '51'
+      NODE_COUNT: '100'
+  node-52:
+    <<: *node
+    environment:
+      NODE_ID: '52'
+      NODE_COUNT: '100'
+  node-53:
+    <<: *node
+    environment:
+      NODE_ID: '53'
+      NODE_COUNT: '100'
+  node-54:
+    <<: *node
+    environment:
+      NODE_ID: '54'
+      NODE_COUNT: '100'
+  node-55:
+    <<: *node
+    environment:
+      NODE_ID: '55'
+      NODE_COUNT: '100'
+  node-56:
+    <<: *node
+    environment:
+      NODE_ID: '56'
+      NODE_COUNT: '100'
+  node-57:
+    <<: *node
+    environment:
+      NODE_ID: '57'
+      NODE_COUNT: '100'
+  node-58:
+    <<: *node
+    environment:
+      NODE_ID: '58'
+      NODE_COUNT: '100'
+  node-59:
+    <<: *node
+    environment:
+      NODE_ID: '59'
+      NODE_COUNT: '100'
+  node-60:
+    <<: *node
+    environment:
+      NODE_ID: '60'
+      NODE_COUNT: '100'
+  node-61:
+    <<: *node
+    environment:
+      NODE_ID: '61'
+      NODE_COUNT: '100'
+  node-62:
+    <<: *node
+    environment:
+      NODE_ID: '62'
+      NODE_COUNT: '100'
+  node-63:
+    <<: *node
+    environment:
+      NODE_ID: '63'
+      NODE_COUNT: '100'
+  node-64:
+    <<: *node
+    environment:
+      NODE_ID: '64'
+      NODE_COUNT: '100'
+  node-65:
+    <<: *node
+    environment:
+      NODE_ID: '65'
+      NODE_COUNT: '100'
+  node-66:
+    <<: *node
+    environment:
+      NODE_ID: '66'
+      NODE_COUNT: '100'
+  node-67:
+    <<: *node
+    environment:
+      NODE_ID: '67'
+      NODE_COUNT: '100'
+  node-68:
+    <<: *node
+    environment:
+      NODE_ID: '68'
+      NODE_COUNT: '100'
+  node-69:
+    <<: *node
+    environment:
+      NODE_ID: '69'
+      NODE_COUNT: '100'
+  node-70:
+    <<: *node
+    environment:
+      NODE_ID: '70'
+      NODE_COUNT: '100'
+  node-71:
+    <<: *node
+    environment:
+      NODE_ID: '71'
+      NODE_COUNT: '100'
+  node-72:
+    <<: *node
+    environment:
+      NODE_ID: '72'
+      NODE_COUNT: '100'
+  node-73:
+    <<: *node
+    environment:
+      NODE_ID: '73'
+      NODE_COUNT: '100'
+  node-74:
+    <<: *node
+    environment:
+      NODE_ID: '74'
+      NODE_COUNT: '100'
+  node-75:
+    <<: *node
+    environment:
+      NODE_ID: '75'
+      NODE_COUNT: '100'
+  node-76:
+    <<: *node
+    environment:
+      NODE_ID: '76'
+      NODE_COUNT: '100'
+  node-77:
+    <<: *node
+    environment:
+      NODE_ID: '77'
+      NODE_COUNT: '100'
+  node-78:
+    <<: *node
+    environment:
+      NODE_ID: '78'
+      NODE_COUNT: '100'
+  node-79:
+    <<: *node
+    environment:
+      NODE_ID: '79'
+      NODE_COUNT: '100'
+  node-80:
+    <<: *node
+    environment:
+      NODE_ID: '80'
+      NODE_COUNT: '100'
+  node-81:
+    <<: *node
+    environment:
+      NODE_ID: '81'
+      NODE_COUNT: '100'
+  node-82:
+    <<: *node
+    environment:
+      NODE_ID: '82'
+      NODE_COUNT: '100'
+  node-83:
+    <<: *node
+    environment:
+      NODE_ID: '83'
+      NODE_COUNT: '100'
+  node-84:
+    <<: *node
+    environment:
+      NODE_ID: '84'
+      NODE_COUNT: '100'
+  node-85:
+    <<: *node
+    environment:
+      NODE_ID: '85'
+      NODE_COUNT: '100'
+  node-86:
+    <<: *node
+    environment:
+      NODE_ID: '86'
+      NODE_COUNT: '100'
+  node-87:
+    <<: *node
+    environment:
+      NODE_ID: '87'
+      NODE_COUNT: '100'
+  node-88:
+    <<: *node
+    environment:
+      NODE_ID: '88'
+      NODE_COUNT: '100'
+  node-89:
+    <<: *node
+    environment:
+      NODE_ID: '89'
+      NODE_COUNT: '100'
+  node-90:
+    <<: *node
+    environment:
+      NODE_ID: '90'
+      NODE_COUNT: '100'
+  node-91:
+    <<: *node
+    environment:
+      NODE_ID: '91'
+      NODE_COUNT: '100'
+  node-92:
+    <<: *node
+    environment:
+      NODE_ID: '92'
+      NODE_COUNT: '100'
+  node-93:
+    <<: *node
+    environment:
+      NODE_ID: '93'
+      NODE_COUNT: '100'
+  node-94:
+    <<: *node
+    environment:
+      NODE_ID: '94'
+      NODE_COUNT: '100'
+  node-95:
+    <<: *node
+    environment:
+      NODE_ID: '95'
+      NODE_COUNT: '100'
+  node-96:
+    <<: *node
+    environment:
+      NODE_ID: '96'
+      NODE_COUNT: '100'
+  node-97:
+    <<: *node
+    environment:
+      NODE_ID: '97'
+      NODE_COUNT: '100'
+  node-98:
+    <<: *node
+    environment:
+      NODE_ID: '98'
+      NODE_COUNT: '100'
+  node-99:
+    <<: *node
+    environment:
+      NODE_ID: '99'
+      NODE_COUNT: '100'
+  runner:
+    image: distributed-systems-lab:local
+    profiles: [tools]
+    mem_limit: 256m
+    cpus: 2.0
+    volumes: [./results:/results]
+    environment:
+      NODE_COUNT: '100'
+    command: ["run", "/results/runs.csv", "3", "3000", "smoke"]

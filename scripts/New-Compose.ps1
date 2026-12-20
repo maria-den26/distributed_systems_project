@@ -1,0 +1,30 @@
+param([ValidateRange(2,500)][int]$Nodes = 100)
+$ErrorActionPreference = 'Stop'
+$projectRoot = Split-Path $PSScriptRoot -Parent
+$lines = [System.Collections.Generic.List[string]]::new()
+$lines.Add('name: distributed-systems-project')
+$lines.Add('x-node: &node')
+$lines.Add('  image: distributed-systems-lab:local')
+$lines.Add('  mem_limit: 96m')
+$lines.Add('  cpus: 0.25')
+$lines.Add('  pids_limit: 64')
+$lines.Add('  stop_grace_period: 3s')
+$lines.Add('services:')
+for ($i = 0; $i -lt $Nodes; $i++) {
+    $lines.Add("  node-$($i):")
+    $lines.Add('    <<: *node')
+    $lines.Add('    environment:')
+    $lines.Add("      NODE_ID: '$i'")
+    $lines.Add("      NODE_COUNT: '$Nodes'")
+}
+$lines.Add('  runner:')
+$lines.Add('    image: distributed-systems-lab:local')
+$lines.Add('    profiles: [tools]')
+$lines.Add('    mem_limit: 256m')
+$lines.Add('    cpus: 2.0')
+$lines.Add('    volumes: [./results:/results]')
+$lines.Add('    environment:')
+$lines.Add("      NODE_COUNT: '$Nodes'")
+$lines.Add('    command: ["run", "/results/runs.csv", "3", "3000", "smoke"]')
+[System.IO.File]::WriteAllLines((Join-Path $projectRoot 'compose.yaml'), $lines)
+Write-Host "Generated compose.yaml for $Nodes nodes."
